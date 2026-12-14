@@ -192,3 +192,4 @@ if (process.env.NODE_ENV !== "production") {
 
 // Ekspor app agar bisa berjalan sebagai serverless function di Vercel
 module.exports = app;
+//ok
